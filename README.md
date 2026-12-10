@@ -22,7 +22,7 @@ Método completo para editar **conteúdos curtos e longos** no DaVinci Resolve c
 ```
 Atualizar: `/plugin marketplace update bnr-edicao`.
 
-**App Claude:** baixe o `.skill` da página de versões (Releases) e envie nas configurações de skills do app.
+**App Claude:** baixe [`dist/bnr-edicao-conteudos.skill`](dist/bnr-edicao-conteudos.skill) (botão de download na página do arquivo) e envie nas configurações de skills do app.
 
 ## Estrutura
 ```

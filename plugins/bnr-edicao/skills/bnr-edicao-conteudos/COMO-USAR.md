@@ -33,7 +33,7 @@ Ela não substitui o editor. **Você continua dono das decisões de gosto**; o C
 - Opcionais: conector do **Kroma**, conector do **Google Drive**, **Higgsfield** (pago por créditos, para gerar narração, imagem e efeitos).
 
 ## Instalar
-**No app Claude:** baixe o arquivo `bnr-edicao-conteudos.skill` (ou o .zip da pasta da skill) e adicione em Configurações → Capacidades/Skills → enviar skill. O caminho exato pode mudar com versões do app.
+**No app Claude:** baixe o arquivo `dist/bnr-edicao-conteudos.skill` do repositório (ou o .zip da pasta da skill) e adicione em Configurações → Capacidades/Skills → enviar skill. O caminho exato pode mudar com versões do app.
 
 **No Claude Code (recebe atualizações):**
 ```
