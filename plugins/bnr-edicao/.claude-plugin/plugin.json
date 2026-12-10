@@ -1,0 +1,7 @@
+{
+  "name": "bnr-edicao",
+  "description": "BNR Edição de Conteúdos: método BNR Films para editar conteúdos curtos e longos no DaVinci Resolve, da decupagem à entrega no Kroma.",
+  "version": "1.0.0",
+  "author": { "name": "Samuel Óbner — BNR Films" },
+  "license": "CC-BY-NC-SA-4.0"
+}

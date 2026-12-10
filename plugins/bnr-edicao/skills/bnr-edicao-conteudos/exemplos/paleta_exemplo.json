@@ -1,0 +1,12 @@
+{
+  "_leia": "Copie para a pasta de trabalho do vídeo como paleta.json e troque pelas cores e fontes DA MARCA DO CLIENTE. Cores em RGB 0-255. As fontes precisam estar em <pasta de trabalho>/fonts/. Este arquivo de exemplo é a paleta 'espresso e dourado' de um projeto real da BNR: serve só para mostrar o formato, não para reaproveitar.",
+  "texto_escuro": [58, 42, 32],
+  "texto_claro": [246, 238, 222],
+  "chave_escura": [[46, 29, 18], [138, 92, 48]],
+  "chave_clara": [[236, 202, 150], [176, 128, 70]],
+  "destaque": [196, 148, 90],
+  "fundo_assinatura": [230, 221, 198],
+  "fonte_linha": "Montserrat[wght].ttf",
+  "fonte_chave": "PlayfairDisplay-Italic[wght].ttf",
+  "fonte_numero": "Montserrat[wght].ttf"
+}

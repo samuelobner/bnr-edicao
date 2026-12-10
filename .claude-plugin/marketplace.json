@@ -1,0 +1,14 @@
+{
+  "name": "bnr-edicao",
+  "owner": { "name": "Samuel Óbner — BNR Films" },
+  "metadata": { "description": "Skills de edição de vídeo da BNR Films para o Claude." },
+  "plugins": [
+    {
+      "name": "bnr-edicao",
+      "source": "./plugins/bnr-edicao",
+      "description": "BNR Edição de Conteúdos: método BNR Films para editar conteúdos curtos e longos no DaVinci Resolve, da decupagem à entrega no Kroma.",
+      "version": "1.0.0",
+      "author": { "name": "Samuel Óbner — BNR Films" }
+    }
+  ]
+}
